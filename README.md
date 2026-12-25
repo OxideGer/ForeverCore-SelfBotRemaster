@@ -41,9 +41,12 @@ An optional module for [ForeverCore](https://github.com/Karrz1/ForeverCore), a s
 
 ## Install
 
-The branch [dev-ForeverCore](https://github.com/OxideGer/ForeverCore/tree/dev-ForeverCore) already contains this module and everything it needs. With it, start at step 2.
+1. In your ForeverCore source folder, get the module:
 
-1. Copy `src`, `tests` and `sql` into your ForeverCore source folder
+   ```
+   git clone https://github.com/OxideGer/ForeverCore-SelfBotRemaster.git src/modules/SelfBotRemaster
+   ```
+
 2. Configure with the module and build the worldserver:
 
    ```
@@ -56,7 +59,7 @@ The branch [dev-ForeverCore](https://github.com/OxideGer/ForeverCore/tree/dev-Fo
    SelfBotRemaster.Enable = 1
    ```
 
-Copy `src/modules/SelfBotRemaster/Addon/ForeverCoreSelfbotPanel` to `Interface/AddOns` of the client. The updater creates two tables in the characters database.
+Copy the folder `sql` of this repository into the ForeverCore source, so the updater finds it. Copy `Addon/ForeverCoreSelfbotPanel` to `Interface/AddOns` of the client. The updater creates two tables in the characters database.
 
 ## State
 

@@ -2,7 +2,7 @@
 
 36 in total, at least one for every talent tree: the same ones the panel lists under **My Rotation > Ready-made**. To use one from here, copy its text and paste it under
 **My Rotation > Import**. The names are builds and jokes every player knows; the lists are starting points and were not tuned in raids.
-Source: `src/modules/SelfBotRemaster/Addon/ForeverCoreSelfbotPanel/Examples.lua`.
+Source: `Addon/ForeverCoreSelfbotPanel/Examples.lua`.
 
 ## Warrior
 
