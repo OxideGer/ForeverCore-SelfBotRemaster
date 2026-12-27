@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/cover.png" alt="SelfBot Remaster" width="860">
+<img src="images/forevercore-banner.png" alt="ForeverCore - SelfBot Remaster" width="860">
 
 # SelfBot Remaster
 
